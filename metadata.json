@@ -1,0 +1,6 @@
+{
+  "name": "AWS CLF-C02 Practice Quiz",
+  "description": "Practice AWS Certified Cloud Practitioner (CLF-C02) exam questions with instant feedback, detailed explanations, and accurate score tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
