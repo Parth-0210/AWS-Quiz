@@ -1,0 +1,56 @@
+{
+  "totalExtracted": 550,
+  "singleSelectCount": 480,
+  "multiSelectCount": 70,
+  "warningsCount": 0,
+  "warnings": [],
+  "duplicateGroupCount": 5,
+  "duplicateGroups": [
+    {
+      "groupId": "dup-1",
+      "matchType": "same_stem_different_options",
+      "questionNumbers": [
+        30,
+        307
+      ],
+      "preview": "Which of the following are pillars of the AWS Well-Architected Framework? (Choose two.)"
+    },
+    {
+      "groupId": "dup-2",
+      "matchType": "same_stem_different_options",
+      "questionNumbers": [
+        79,
+        486
+      ],
+      "preview": "Which task is the customer’s responsibility, according to the AWS shared responsibility model?"
+    },
+    {
+      "groupId": "dup-3",
+      "matchType": "same_stem_different_options",
+      "questionNumbers": [
+        89,
+        442
+      ],
+      "preview": "Which of the following are advantages of moving to the AWS Cloud? (Choose two.)"
+    },
+    {
+      "groupId": "dup-4",
+      "matchType": "same_stem_different_options",
+      "questionNumbers": [
+        132,
+        198,
+        285
+      ],
+      "preview": "Which task is a responsibility of AWS, according to the AWS shared responsibility model?"
+    },
+    {
+      "groupId": "dup-5",
+      "matchType": "exact_duplicate",
+      "questionNumbers": [
+        369,
+        400
+      ],
+      "preview": "Which AWS service can a company use to manage encryption keys in the cloud?"
+    }
+  ]
+}
