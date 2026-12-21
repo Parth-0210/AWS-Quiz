@@ -1,20 +1,33 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# AWS CLF-C02 Practice Quiz
 
-# Run and deploy your AI Studio app
+A practice platform designed to help learners prepare for the AWS Certified Cloud Practitioner (CLF-C02) certification exam.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/dbc162c1-399b-499d-a892-cf4603cabdc9
+- Practice AWS CLF-C02 questions.
+- Single-correct and multiple-correct questions.
+- Instant answer evaluation.
+- Detailed quiz results and scoring.
+- Responsive interface for desktop and mobile.
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
-
+**Prerequisites:** Node.js
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+
+   ```bash
+   npm install
+   ```
+
+2. Configure the required environment variables in `.env.local`.
+
+3. Start the development server:
+
+   ```bash
+   npm run dev
+   ```
+
+## Disclaimer
+
+This project is an independent educational practice tool. It is not affiliated with, endorsed by, or sponsored by Amazon Web Services (AWS).
